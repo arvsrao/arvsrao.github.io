@@ -28,7 +28,7 @@ While I left academic mathematics, mathematics never *left* me. How I think abou
 
 [1]: https://developer.here.com/products/geocoding-and-search
 [2]: https://x.com/cwcomplex
-[3]: http://ir.uiowa.edu/etd/582/
+[3]: https://doi.org/10.17077/etd.qagw9edr
 [4]: https://youtu.be/n7ZpUrsUzZo
 [5]: https://ieeexplore.ieee.org/document/6164756
 [6]: https://itero.com/de
